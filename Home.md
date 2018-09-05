@@ -7,4 +7,4 @@ Welcome to the PlanetsQuiz wiki!
 * Progress HUD
 * UIView.animate and more
 
-![](https://imgur.com/Uv9sQZh)
+![Planets Quiz App](https://imgur.com/Uv9sQZh)
