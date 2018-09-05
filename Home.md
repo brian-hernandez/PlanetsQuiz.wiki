@@ -6,5 +6,3 @@ Welcome to the PlanetsQuiz wiki!
 * MVC
 * Progress HUD
 * UIView.animate and more
-
-![Planets Quiz App](http://imgur.com/Uv9sQZh)
